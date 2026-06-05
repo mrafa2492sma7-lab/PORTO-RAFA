@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio | Muhammad Rafa Dewanto</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#000,#1a1a1a,#000);
+    color:white;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:30px;
+    overflow-x:hidden;
+}
+
+.container{
+    width:900px;
+    background:rgba(255,255,255,0.05);
+    backdrop-filter:blur(10px);
+    border:1px solid rgba(255,255,255,0.2);
+    border-radius:25px;
+    padding:40px;
+    animation:fadeIn 1.5s ease;
+}
+
+.header{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.profile-pic{
+    width:180px;
+    height:180px;
+    border-radius:50%;
+    object-fit:cover;
+    border:4px solid white;
+    box-shadow:
+        0 0 20px white,
+        0 0 40px rgba(255,255,255,0.5);
+    animation:float 4s ease-in-out infinite;
+}
+
+.header h1{
+    margin-top:20px;
+    font-size:40px;
+    letter-spacing:2px;
+}
+
+.header p{
+    color:#cfcfcf;
+    margin-top:10px;
+}
+
+.section{
+    margin-top:30px;
+}
+
+.section h2{
+    margin-bottom:15px;
+    border-left:5px solid white;
+    padding-left:12px;
+}
+
+.card{
+    background:rgba(255,255,255,0.05);
+    border:1px solid rgba(255,255,255,0.15);
+    padding:18px;
+    border-radius:15px;
+    margin-bottom:15px;
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 0 20px rgba(255,255,255,0.3);
+}
+
+.footer{
+    text-align:center;
+    margin-top:30px;
+    color:#999;
+}
+
+@keyframes float{
+    0%{
+        transform:translateY(0);
+    }
+    50%{
+        transform:translateY(-15px);
+    }
+    100%{
+        transform:translateY(0);
+    }
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* Partikel background */
+.circle{
+    position:fixed;
+    border-radius:50%;
+    background:rgba(255,255,255,0.08);
+    animation:move 12s linear infinite;
+}
+
+.c1{
+    width:100px;
+    height:100px;
+    left:10%;
+    top:20%;
+}
+
+.c2{
+    width:150px;
+    height:150px;
+    right:10%;
+    top:60%;
+}
+
+.c3{
+    width:80px;
+    height:80px;
+    left:70%;
+    top:15%;
+}
+
+@keyframes move{
+    50%{
+        transform:translateY(-30px);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="circle c1"></div>
+<div class="circle c2"></div>
+<div class="circle c3"></div>
+
+<div class="container">
+
+    <div class="header">
+        <img src="foto.jpg" alt="Foto Profil" class="profile-pic">
+
+        <h1>Muhammad Rafa Dewanto</h1>
+        <p>Student • Future Developer</p>
+    </div>
+
+    <div class="section">
+        <h2>Data Diri</h2>
+
+        <div class="card">
+            <p><b>Nama :</b> Muhammad Rafa Dewanto</p>
+            <p><b>Umur :</b> 16 Tahun</p>
+            <p><b>Sekolah :</b> SMA Prestasi Prima</p>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Riwayat Pendidikan</h2>
+
+        <div class="card">
+            <p>📚 MI Al Ikhlas (SD)</p>
+        </div>
+
+        <div class="card">
+            <p>📚 SMP Negeri 81 (SMP)</p>
+        </div>
+
+        <div class="card">
+            <p>📚 SMA Prestasi Prima (SMA)</p>
+        </div>
+    </div>
+
+    <div class="footer">
+        © 2026 Muhammad Rafa Dewanto
+    </div>
+
+</div>
+
+</body>
+</html>
